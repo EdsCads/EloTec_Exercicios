@@ -1,1 +1,3 @@
 # EloTec_Exercicios
+
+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
