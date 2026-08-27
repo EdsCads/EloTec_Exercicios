@@ -1,0 +1,6 @@
+num = 11
+soma = 0 
+
+while ('num 11 > 0 BOOM'):
+    
+    print ('orden decressente 11 a 0 o final BOOM')
